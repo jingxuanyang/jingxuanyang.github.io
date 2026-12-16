@@ -93,7 +93,7 @@ type: page
 10. 张毅、**杨敬轩**、晏松、何泓霖、陈宝刚、杨锐、马超，一种数据安全性分级方法、装置、存储介质和电子装置，已受理，申请号：CN202310086159.9 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310086159.pdf)]
 11. 张毅、**杨敬轩**、何蜀燕、张佐、张磊、叶德建，一种面向单诊室的医院就诊顺序优化方法及装置，已授权，专利号：ZL202111026993.6 [[说明书](https://www.jingxuanyang.com/file_upload/CN202111026993.pdf)] [[证书](https://www.jingxuanyang.com/file_upload/ZL2021110269936.pdf)]
 12. 张毅、**杨敬轩**、何蜀燕、张佐、张磊、叶德建，一种候诊等待时间预测方法、装置及存储介质，已受理，申请号：CN202310215685.0 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310215685.pdf)]
-13. 张毅、**杨敬轩**、何蜀燕、张佐、张磊、叶德建，一种候诊排队优化方法、装置及存储介质，已授权，专利号：ZL202310215686.5 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310215686.pdf)]
+13. 张毅、**杨敬轩**、何蜀燕、张佐、张磊、叶德建，一种候诊排队优化方法、装置及存储介质，已授权，专利号：ZL202310215686.5 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310215686.pdf)] [[证书](https://www.jingxuanyang.com/file_upload/ZL2023102156865.pdf)]
 14. 封硕、邢程亮、**杨敬轩**、刘云浩，一种面向稀疏样本的图像识别模型适配方法及系统，已受理，申请号：CN202611737281.8
 15. 封硕、任坤、**杨敬轩**、陆秋婧、张毅、胡坚明，一种自动驾驶测试方法及自动驾驶测试装置，已受理，申请号：CN202411479527.7 [[说明书](https://www.jingxuanyang.com/file_upload/CN202411479527.pdf)]
 16. 裴华鑫、许伟超、**杨敬轩**、褚栖桐、赵千川，一种面向无人系统差异性的弹性测试方法及装置，已受理，申请号：CN202610243080.6 [[说明书](https://www.jingxuanyang.com/file_upload/CN202610243080.pdf)]
@@ -104,7 +104,7 @@ type: page
 21. 张毅、何泓霖、封硕、**杨敬轩**、彭黎辉、张佐，一种实现自动驾驶感知层测试场景生成的方法，已受理，申请号：CN202310513125.3 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310513125.pdf)]
 22. 封硕、李述、张毅、**杨敬轩**、 何泓霖，一种测试评估的方法、计算机存储介质及终端，已受理，申请号：CN202410336952.4 [[说明书](https://www.jingxuanyang.com/file_upload/CN202410336952.pdf)]
 23. 封硕、李述、陆秋婧、**杨敬轩**、何林轩、张毅、胡坚明，场景相似度网络训练、典型场景获取、测试方法和平台，已受理，申请号：CN202411426595.7 [[说明书](https://www.jingxuanyang.com/file_upload/CN202411426595.pdf)]
-24. 封硕、白若瑄、张毅、**杨敬轩**、陆秋婧，一种稀疏关键度预测模型训练方法、预测系统和方法，已授权，专利号：ZL202410585343.2 [[说明书](https://www.jingxuanyang.com/file_upload/CN202410585343.pdf)]
+24. 封硕、白若瑄、张毅、**杨敬轩**、陆秋婧，一种稀疏关键度预测模型训练方法、预测系统和方法，已授权，专利号：ZL202410585343.2 [[说明书](https://www.jingxuanyang.com/file_upload/CN202410585343.pdf)] [[证书](https://www.jingxuanyang.com/file_upload/ZL2024105853432.pdf)]
 25. 张毅、何泓霖、晏松、**杨敬轩**、陈宝刚、杨锐、马超，一种用于共享数据访问的用户身份可信辨识的方法，已授权，专利号：ZL202310513163.9 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310513163.pdf)] [[证书](https://www.jingxuanyang.com/file_upload/ZL2023105131639.pdf)]
 26. 张毅、田野、裴华鑫、李力、**杨敬轩**，一种确定车路协同环境下行车风险场的方法和装置，已授权，专利号：ZL202111056727.8 [[说明书](https://www.jingxuanyang.com/file_upload/CN202111056727.pdf)] [[证书](https://www.jingxuanyang.com/file_upload/ZL2021110567278.pdf)]
 27. 张毅、裴华鑫、姚丹亚、封硕、**杨敬轩**、李力，一种面向自动驾驶的自组织路径规划方法及装置，已授权，专利号：ZL202310148934.9 [[说明书](https://www.jingxuanyang.com/file_upload/CN202310148934.pdf)] [[证书](https://www.jingxuanyang.com/file_upload/ZL2023101489349.pdf)]
