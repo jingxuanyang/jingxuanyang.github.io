@@ -63,8 +63,9 @@ type: page
 1. IEEE Transactions on Intelligent Transportation Systems ([T-ITS](https://ieee-itss.org/pub/t-its/))
 2. IEEE Transactions on Intelligent Vehicles ([T-IV](https://ieee-itss.org/pub/t-iv/))
 3. Accident Analysis and Prevention ([AAP](https://www.sciencedirect.com/journal/accident-analysis-and-prevention))
-4. Journal of Advanced Transportation ([JAT](https://onlinelibrary.wiley.com/page/journal/1409))
-5. SAE International Journal of Electrified Vehicles ([JEV](https://www.sae.org/publications/collections/content/E-JOURNAL-14))
+4. Reliability Engineering & System Safety ([RESS](https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety))
+5. Journal of Advanced Transportation ([JAT](https://onlinelibrary.wiley.com/page/journal/1409))
+6. SAE International Journal of Electrified Vehicles ([JEV](https://www.sae.org/publications/collections/content/E-JOURNAL-14))
 
 ## 会议审稿
 
